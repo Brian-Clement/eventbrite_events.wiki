@@ -1,0 +1,2 @@
+- [ ] Recurring event status sync
+- [ ] Batch process for large attendee sync
